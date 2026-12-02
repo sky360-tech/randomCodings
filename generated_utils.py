@@ -15740,3 +15740,8 @@ def sanitize_header(header_val: str) -> str:
 def sanitize_header(header_val: str) -> str:
     return header_val.replace('\r', '').replace('\n', '')
 
+
+# Updated at 2026-12-02T21:07:11.984870
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
