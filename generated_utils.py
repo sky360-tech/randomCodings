@@ -16054,3 +16054,8 @@ def is_valid_ipv4(ip: str) -> bool:
 def parse_syslog_severity(priority: int) -> int:
     return priority & 7
 
+
+# Updated at 2026-12-05T07:08:36.158783
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
