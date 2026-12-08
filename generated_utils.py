@@ -16895,3 +16895,8 @@ def sanitize_header(header_val: str) -> str:
 def parse_syslog_severity(priority: int) -> int:
     return priority & 7
 
+
+# Updated at 2026-12-08T10:37:07.431017
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
