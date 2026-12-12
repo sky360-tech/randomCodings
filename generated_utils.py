@@ -17775,3 +17775,8 @@ def parse_syslog_severity(priority: int) -> int:
 def xor_encrypt(data: bytes, key: int) -> bytes:
     return bytes([b ^ key for b in data])
 
+
+# Updated at 2026-12-12T14:26:30.637788
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
