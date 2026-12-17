@@ -18828,3 +18828,8 @@ def is_valid_ipv4(ip: str) -> bool:
 def sanitize_header(header_val: str) -> str:
     return header_val.replace('\r', '').replace('\n', '')
 
+
+# Updated at 2026-12-17T05:27:14.866269
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
