@@ -20506,3 +20506,8 @@ def sanitize_header(header_val: str) -> str:
 def xor_encrypt(data: bytes, key: int) -> bytes:
     return bytes([b ^ key for b in data])
 
+
+# Updated at 2026-12-24T05:41:22.814830
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
